@@ -1,0 +1,17 @@
+ingredient_a,ingredient_b,severity,reason_code,user_safe_message
+EUK_134,VITAMIN_C_LOWPH,HARD,redox_instability,Don’t combine EUK 134 with low‑pH Vitamin C (L‑ascorbic forms) in the same routine.
+EUK_134,VITAMIN_C_DERIVATIVE,SOFT,redox_instability,"To be safe, separate EUK 134 and Vitamin C derivatives into different routines if you notice irritation."
+EUK_134,DIRECT_ACID,HARD,redox_instability,Don’t combine EUK 134 with direct acids (AHA/BHA) in the same routine.
+EUK_134,COPPER_PEPTIDES,HARD,unknown_interaction,Don’t combine EUK 134 with copper peptides in the same routine.
+EUK_134,PEPTIDES,SOFT,unknown_interaction,"To be safe, separate EUK 134 and peptides into different routines."
+COPPER_PEPTIDE_1ST_GEN,DIRECT_ACID,HARD,peptide_degradation,Avoid 1st‑gen copper peptides (GHK‑Cu) with hydroxy acids (AHA/BHA) in the same routine.
+COPPER_PEPTIDE_1ST_GEN,RETINOIDS,HARD,irritation_risk,Avoid 1st‑gen copper peptides (GHK‑Cu) with retinoids (incl. tretinoin) in the same routine.
+COPPER_PEPTIDE_1ST_GEN,VITAMIN_C_LOWPH,HARD,peptide_metal_interaction,Avoid 1st‑gen copper peptides (GHK‑Cu) with low‑pH Vitamin C in the same routine.
+COPPER_PEPTIDE_2ND_GEN,VITAMIN_C_LOWPH,SOFT,peptide_metal_interaction,"Many people prefer separating 2nd‑gen copper peptides from low‑pH Vitamin C; if irritation occurs, split AM/PM."
+COPPER_PEPTIDES,VITAMIN_C_LOWPH,SOFT,peptide_metal_interaction,"If using copper peptides, consider separating from low‑pH Vitamin C (L‑ascorbic forms) to minimize instability/irritation."
+PEPTIDES,VITAMIN_C_LOWPH,SOFT,pH_sensitivity,"If you notice stinging, separate peptides and low‑pH Vitamin C into different routines."
+NIACINAMIDE,VITAMIN_C_LOWPH,SOFT,compatibility_debated,"Most modern formulas can be used together, but if you get flushing or irritation, split niacinamide and low‑pH Vitamin C AM/PM."
+RETINOIDS,DIRECT_ACID,HARD,same_session_irritation,Don’t use retinoids and direct acids in the same routine. Alternate nights instead.
+BENZOYL_PEROXIDE,RETINOIDS,HARD,irritation_risk,Don’t combine benzoyl peroxide with retinoids in the same routine (high irritation risk).
+BENZOYL_PEROXIDE,DIRECT_ACID,HARD,irritation_risk,Don’t combine benzoyl peroxide with direct acids (AHA/BHA) in the same routine.
+BENZOYL_PEROXIDE,VITAMIN_C_LOWPH,HARD,oxidation,Don’t combine benzoyl peroxide with low‑pH Vitamin C in the same routine (may inactivate and irritate).

@@ -1,0 +1,9 @@
+Compliance Level,Regex Pattern,Replacement / Guidance
+Do-not-use,\b(treat|treats|treated|treating|treatment)\b,"Use appearance-based phrasing (e.g., 'supports the appearance of…')"
+Do-not-use,\b(cure|cures|curing|cured)\b,Remove entirely; no cosmetic substitute
+Do-not-use,\b(prevent|prevents|preventing|prevention)\b,Replace with 'helps reduce the look/risk of' if cosmetic
+Do-not-use,\b(heal|heals|healing|healed)\b,Use 'comforting' or 'soothing feel' language
+Do-not-use,\b(stimulate|stimulates|stimulating|stimulation)\b\s+collagen,Replace with 'supports the look of firmness'
+Borderline,\b(anti[-\s]?inflammatory)\b,Use only as 'comforting/soothing feel'; avoid disease context
+Borderline,\b(clinically\s+proven)\b,Allowed only with substantiation; otherwise remove
+Allowed,\b(improves?|improving)\s+the\s+look\b,Cosmetic appearance claim

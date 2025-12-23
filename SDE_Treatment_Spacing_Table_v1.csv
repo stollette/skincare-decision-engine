@@ -1,0 +1,18 @@
+protocol,area,min_days,max_days,notes
+AHA_BHA_SUPERFICIAL,FACE,7,14,Weekly (advanced) or every other week (preferred). Series 6–8.
+TCA_JESSNERS,FACE,30,45,Strong peels spaced 30–45 days; deeper protocols longer.
+JESSNERS_1_LAYER,FACE,14,14,Every 2 weeks.
+JESSNERS_2_3_LAYER,FACE,14,28,Every 2–4 weeks.
+JESSNERS_4_5_LAYER,FACE,28,49,Every 4–7 weeks.
+TCA7_1_LAYER,FACE,14,21,Every 2–3 weeks.
+TCA7_2_3_LAYER,FACE,21,28,Every 3–4 weeks.
+TCA7_4_5_LAYER,FACE,28,49,Every 4–7 weeks.
+TCA13_1_LAYER,FACE,14,21,Every 2–3 weeks.
+TCA13_2_3_LAYER,FACE,28,28,Every 4 weeks.
+TCA13_4_5_LAYER,FACE,28,49,Every 4–7 weeks.
+TCA20_1_LAYER,FACE,21,35,Every 3–5 weeks.
+TCA20_2_3_LAYER,FACE,28,49,Every 4–7 weeks.
+TCA20_4_5_LAYER,FACE,90,120,Every 3–4 months.
+BODY_PEEL,BODY,28,49,Body peels every 4–7 weeks; never more than 1x/month.
+CROSS,SPOT,35,35,CROSS no more often than every 5 weeks.
+INFUSION_MODALITY,FACE,14,28,After infusion/needling: wait 2–4 weeks before other modalities.

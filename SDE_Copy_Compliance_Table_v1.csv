@@ -1,0 +1,11 @@
+Screen,Compliance Level,Phrase / Pattern,Replacement or Notes
+Onboarding / Safety Gate,Do-not-use,treats acne,Use 'supports the appearance of blemish-prone skin' instead
+Onboarding / Safety Gate,Do-not-use,treats melasma,Use 'supports the appearance of uneven pigmentation'
+Onboarding / Safety Gate,Do-not-use,medical-grade,Remove; implies drug/device claim
+Peel Finder,Allowed,improves the look of texture,Cosmetic appearance claim
+Peel Finder,Allowed,supports a more even-looking tone,Cosmetic appearance claim
+Product Detail,Borderline,anti-inflammatory,Use only with 'comforting' or 'soothing feel' phrasing
+Product Detail,Do-not-use,stimulates collagen,Structure/function drug claim
+Routine Builder,Allowed,supports barrier comfort,Barrier-support language only
+Post-Peel Recovery,Allowed,helps skin feel calmer,Subjective feel claim
+Ask Dr. Platinum,Do-not-use,treat,AI must rewrite to appearance-based phrasing

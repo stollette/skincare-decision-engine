@@ -1,0 +1,6 @@
+key,text
+EDUCATIONAL_ONLY,"This system provides educational information and safety gating. It does not diagnose, treat, cure, or prevent any disease."
+ASSUME_RISK,User assumes all risk for at-home procedures and product use.
+FOLLOW_DIRECTIONS,Products must be used exactly as directed. Do not extend contact times or alter formulations.
+STOP_IF_ADVERSE,"Stop immediately if severe burning, blistering, or unexpected reaction occurs and seek medical guidance."
+SUN_PROTECTION,Sun avoidance and broad-spectrum SPF are required after procedures for the specified recovery window.

@@ -1,0 +1,11 @@
+name = "skincare-decision-engine"
+main = "src/index.ts"
+compatibility_date = "2025-12-22"
+
+[vars]
+ENGINE_VERSION = "1.0.0"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sde_db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"

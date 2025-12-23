@@ -1,0 +1,17 @@
+rule_id,priority,match_field,match_type,pattern,emit_tag,emit_format,notes
+TAG002,57,name+ingredients,regex,\b(mask|peeling solution|AHA\s*30%|BHA\s*2%)\b,AHA_BHA_MASK,pipe,High-intensity rinse-off acid mask. Frequency-capped.
+TAG014,63,name+ingredients,regex,\b(benzoyl\s*peroxide|benzoyl|BP\s*\d+%)\b,BENZOYL_PEROXIDE,pipe,Oxidizing acne active; tends to be an 'exclusive' active in a routine.
+TAG015,64,name+ingredients,regex,\b(GHK-?Cu|GHK\s*copper|1st\s*gen\s*copper)\b,COPPER_PEPTIDE_1ST_GEN,pipe,Fragile copper peptide; avoid hydroxy acids and tretinoin in same routine (per Platinum guidance).
+TAG016,64,name+ingredients,regex,\b(CP\s*Serum|Super\s*CP|Super\s*Cop|2nd\s*gen\s*copper)\b,COPPER_PEPTIDE_2ND_GEN,pipe,Stable copper peptide category; OK with hydroxy acids and tretinoin (per Platinum guidance).
+TAG009,68,name+ingredients,regex,\b(copper\s*peptide|GHK-?Cu|copper tripeptide)\b,COPPER_PEPTIDES,pipe,"Copper peptides are the strictest peptide class; avoid acids, vitamin C, EUK."
+TAG007,69,name+ingredients,regex,\b(EUK\s*134|ethylbisiminomethylguaiacol)\b,EUK_134,pipe,"Strong redox-active antioxidant. Commonly advised not to combine with acids, vitamin C, or copper peptides in same routine."
+TAG003,73,name+ingredients,regex,\b(retinol|retinal|retinoid|tretinoin|adapalene|hydroxypinacolone|HPR|granactive)\b,RETINOIDS,pipe,Any vitamin A derivative. PM only by default. Avoid stacking multiple retinoids.
+TAG004,83,name+ingredients,regex,\b(L-?ascorbic|ascorbic acid|LAA)\b,VITAMIN_C_LOWPH,pipe,Low-pH ascorbic acid forms. Conservative compatibility rules apply.
+TAG005,93,name+ingredients,regex,\b(ascorbyl glucoside|magnesium ascorbyl phosphate|MAP\b|sodium ascorbyl phosphate|SAP\b|tetrahexyldecyl|THD\b|tetraisopalmitate)\b,VITAMIN_C_DERIVATIVE,pipe,Vitamin C derivatives generally more compatible than LAA. Keep incompatibilities lighter unless brand specifically warns.
+TAG010,93,name+ingredients,regex,\b(hyaluronic|glycerin|panthenol|beta-?glucan|aloe|urea|amino acids|marine)\b,HYDRATORS_WATER,pipe,Generally safe and compatible; used as buffer.
+TAG011,95,name+ingredients,regex,\b(squalane|marula|rosehip|borage|argan|oil)\b,OILS_EMOLLIENTS,pipe,Oils/emollients. Usually last step before occlusive/SPF.
+TAG013,96,name+ingredients,regex,\b(kojic|arbutin|tranexamic|licorice|tyrosinase)\b,MELANIN_INHIBITOR,pipe,Pre-peel pigment suppression products; required per Peel University for certain Fitzpatrick/acid combos.
+TAG008,97,name+ingredients,regex,\b(peptide|matrixyl|argireline|buffet)\b,PEPTIDES,pipe,General peptide serums (non-copper). Avoid strong acids in same routine; conservative rule.
+TAG006,98,name+ingredients,regex,\b(niacinamide|nicotinamide|vitamin\s*B3)\b,NIACINAMIDE,pipe,Widely compatible. Some users avoid pairing with low-pH LAA; treat as soft warning.
+TAG012,98,name+ingredients,regex,\b(SPF|sunscreen|broad spectrum)\b,SUNSCREEN,pipe,Daytime final step. Always allow unless specific contraindication.
+TAG001,100,name+ingredients,regex,\b(AHA|BHA|PHA|glycolic|lactic|mandelic|salicylic|azelaic|exfoliat(ing|ion)|peel)\b,DIRECT_ACIDS,pipe,General bucket for leave-on or rinse-off exfoliating acids. For azelaic: tag as DIRECT_ACIDS only if formula is explicitly acidic/exfoliating; otherwise keep AZELAIC_ACID.

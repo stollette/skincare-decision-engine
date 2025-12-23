@@ -1,0 +1,11 @@
+Rule_Type,Severity_Points,Action,Trigger_Condition,Notes
+Allowed,0,None,,
+Borderline,2,Warn,,
+Do-not-use,10,Block+Rewrite,,
+Threshold,20,Yellow,Rolling_Severity_30d >= 20,"Show warnings, allow rewrite"
+Threshold,50,Red,Rolling_Severity_30d >= 50 OR Rolling_DoNotUse_30d >= 2,Lock AI features
+Lock,,AI_Locked,Rolling_DoNotUse_30d >= 2,Hide Ask Dr outputs
+Lock,,Peel_Locked,Rolling_DoNotUse_30d >= 3 OR Rolling_Severity_30d >= 80,Hide medium peels
+Lock,,Full_Locked,Rolling_DoNotUse_30d >= 5,Disable sharing/export
+Unlock,,AI_Locked,Cooldown 7 days,Auto-unlock
+Unlock,,Peel_Locked,Cooldown 14 days,Auto-unlock

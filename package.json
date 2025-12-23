@@ -1,0 +1,20 @@
+{
+  "name": "skincare-decision-engine-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:create": "wrangler d1 create sde_db",
+    "db:migrate:local": "wrangler d1 migrations apply sde_db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply sde_db",
+    "seed:generate": "node scripts/generate_seed_sql.mjs",
+    "seed:local": "npm run seed:generate && wrangler d1 execute sde_db --local --file seed.generated.sql",
+    "seed:remote": "npm run seed:generate && wrangler d1 execute sde_db --file seed.generated.sql"
+  },
+  "devDependencies": {
+    "wrangler": "^3.114.0",
+    "@cloudflare/workers-types": "^4.20251219.0"
+  }
+}

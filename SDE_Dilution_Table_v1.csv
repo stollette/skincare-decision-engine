@@ -1,0 +1,11 @@
+acid,stock_percent,diluent,mix_ratio_stock_to_diluent,result_percent
+TCA,30.0,water,1:2,10.0
+TCA,30.0,water,1:1,15.0
+TCA,30.0,water,2:1,20.0
+TCA,30.0,water,5:1,25.0
+GLYCOLIC,70.0,water,5:1,60.0
+GLYCOLIC,70.0,water,5:2,50.0
+GLYCOLIC,70.0,water,10:7,40.0
+GLYCOLIC,70.0,water,4:5,30.0
+GLYCOLIC,70.0,water,2:5,20.0
+SALICYLIC,,alcohol,(if dilution needed),

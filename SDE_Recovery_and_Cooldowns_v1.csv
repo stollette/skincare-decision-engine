@@ -1,0 +1,10 @@
+treatment,phase,rules
+TCA_OR_JESSNERS,DAY1,"If no irritation: allow limited specialty post-peel products (e.g., melanin inhibitor / specialty peptides). Optional LM 1x/day until flaking begins. Follow with healing oil + SPF."
+TCA_OR_JESSNERS,DAY2_PLUS,Healing-only until shedding complete: gentle cleanser + healing products + SPF. Block leave-on acids/retinoids/toners/strong serums.
+HYDROXY,DAY1,If no irritation: optional limited specialty post-peel products; then healing oil + SPF.
+HYDROXY,DAY2_PLUS,Healing-only until shedding complete.
+TCA_OR_JESSNERS_PLUS_DREAM,DAY1,"Dream Peel isolation: Dream Peel must be the ONLY product applied on Day 1 (no actives, no healing oils before/after)."
+CROSS,SCAB_ATTACHED,Do not pick. Healing ointment allowed. Block copper peptides until scab detaches.
+CROSS,SCAB_DETACHED,Copper peptides allowed; continue gentle care + SPF.
+INFUSION,0_24H,No sweating exercise; no steam/swimming; hygiene caution.
+INFUSION,DAY0_3,Block retinoids/strong leave-on acids for 3 days; allow gentle cleanse + moisturizer + SPF. LED allowed.

@@ -1,0 +1,19 @@
+copy_key,mode,message
+INCOMPAT_EUK_VITC,clinical,Don’t use EUK 134 and Vitamin C in the same routine. Separate by day or AM/PM.
+INCOMPAT_EUK_VITC,glam,EUK 134 and Vitamin C don’t play nice together. Split them up (AM/PM or alternate days).
+INCOMPAT_COPPER_ACID,clinical,Avoid combining copper peptides with direct acids in the same routine. Separate by AM/PM or alternate days.
+INCOMPAT_COPPER_ACID,glam,Copper peptides + strong acids = drama. Keep them in different routines (AM/PM or alternate days).
+SOFT_NIAC_VITC,clinical,"Some people prefer separating niacinamide and low‑pH Vitamin C to reduce irritation. If you tolerate it, it’s often fine."
+SOFT_NIAC_VITC,glam,"If your skin gets spicy, try splitting niacinamide and low‑pH Vitamin C into AM vs PM. If you’re fine, you’re fine."
+POST_PEEL_LOCK,clinical,Post-peel: your skin is in recovery. Skip acids and retinoids until fully healed; use healing-only products.
+POST_PEEL_LOCK,glam,"Post-peel = recovery era. No acids, no retinoids. Just soothing, healing, and sunscreen."
+RETINOID_DUP,clinical,Use only one retinoid at a time to reduce irritation and overuse.
+RETINOID_DUP,glam,One retinoid is plenty. Doubling up usually backfires.
+warn_benzoyl_exclusive,clinical,"Benzoyl peroxide is best used alone in a routine. Separate it from acids, retinoids, and low‑pH vitamin C to reduce irritation."
+warn_benzoyl_exclusive,glam,"BP is a strong, bossy active. Keep it solo tonight—save acids/retinoids/Vit C for another routine."
+warn_copper_1st_gen_conflict,clinical,1st‑generation copper peptides (GHK‑Cu) are fragile and can break down with acids or retinoids. Split these into different routines.
+warn_copper_1st_gen_conflict,glam,GHK‑Cu is delicate—don’t throw it into the acid/retinoid mosh pit. Separate routines = better results.
+warn_post_infusion_3days,clinical,"After micro‑infusion/needling, avoid acids and retinoids for at least 3 days. Focus on gentle hydration and barrier support."
+warn_post_infusion_3days,glam,Post-needling: no acids or retinoids for 3 days. Baby your barrier and let the glow set in.
+warn_retinoid_acid_same_session,clinical,Retinoids and direct acids can be too irritating in the same routine. Alternate nights instead.
+warn_retinoid_acid_same_session,glam,Retinoid + acid in one go is a fast track to spicy face. Split them—alternate nights.

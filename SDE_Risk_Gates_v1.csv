@@ -1,0 +1,8 @@
+contraindication,severity,rule
+accutane_within_12_months,HARD_BLOCK,At-home peels not permitted; consult a clinician.
+pregnant,HARD_BLOCK_SELECTED,"Lock out salicylic, TCA, Jessners peels."
+active_herpes,HARD_BLOCK,Postpone until cleared; consider clinician-guided antiviral plan.
+warts,HARD_BLOCK,Do not peel over warts.
+history_keloids,HARD_BLOCK,High scarring risk—do not proceed.
+skin_irritated_or_wounded,HARD_BLOCK,Wait until barrier is restored.
+waxed_or_shaved_within_24h,HARD_BLOCK,Wait 24 hours after hair removal.
